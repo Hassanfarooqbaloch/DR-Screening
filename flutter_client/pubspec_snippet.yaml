@@ -1,0 +1,12 @@
+# Add these two packages to your Flutter project's pubspec.yaml (or run:
+#   flutter pub add http image_picker )
+# Then copy lib/dr_api.dart and lib/main.dart into your project's lib/ folder.
+dependencies:
+  http: ^1.2.0
+  image_picker: ^1.1.0
+
+# Android, android/app/src/main/AndroidManifest.xml
+#   inside <manifest>:      <uses-permission android:name="android.permission.INTERNET"/>
+#   if you see "Cleartext HTTP traffic not permitted" while using an http:// address,
+#   add this attribute to the <application> tag:   android:usesCleartextTraffic="true"
+#   (use an https address, such as the Colab tunnel, to avoid needing it)

@@ -1,0 +1,8 @@
+# Never commit dataset images or anything derived from them (see the dataset terms).
+data/
+raw/
+runs/
+server_data/
+*.pt
+__pycache__/
+*.ipynb_checkpoints
